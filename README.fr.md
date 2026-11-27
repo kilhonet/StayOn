@@ -24,13 +24,13 @@ Les paramètres d'alimentation et de veille de Windows ne sont jamais modifiés.
 
 - **Un seul clic** — Cliquez sur le chat pour activer ou désactiver l'anti‑veille. Le menu contextuel et l'icône de la zone de notification fonctionnent aussi.
 - **Icône de la zone de notification** — En couleur quand l'anti‑veille est actif, grise quand il est désactivé. Clic gauche pour activer ou désactiver, clic droit pour ouvrir le même menu que le chat.
-- **Empêche l'extinction de l'écran, la veille et le verrouillage** — L'économiseur d'écran, l'extinction de l'écran, le mode veille et le verrouillage automatique ne se déclenchent pas. Empêche aussi les messageries comme Teams de vous afficher « Absent ».
+- **Empêche l'extinction de l'écran, la veille et le verrouillage** — L'économiseur d'écran, l'extinction de l'écran, le mode veille et le verrouillage automatique ne se déclenchent pas. Empêche aussi les messageries de vous afficher « Absent ».
 - **Aucune modification des paramètres Windows** — Les options d'alimentation et les stratégies de groupe restent intactes. Aucun droit d'administrateur nécessaire.
 - **Un chat à placer où vous voulez** — Faites‑le glisser où bon vous semble ; la position est mémorisée. Il ne peut pas sortir de l'écran.
 - **Taille du chat 100 % · 200 % · 400 %** — Choisissez la taille du chat selon votre moniteur. Net même sur les écrans haute résolution (HiDPI). Vous pouvez aussi masquer le chat et n'utiliser que l'icône de la zone de notification.
 - **Temps de fonctionnement** — Affiche dans la barre des tâches le temps écoulé depuis le démarrage, comme une horloge à LED. 8 couleurs au choix.
 - **Lancer au démarrage** — Le chat apparaît 3 minutes après l'ouverture de session (version avec installateur).
-- **Léger et simple** — Réécrit en C : un exécutable d'environ 100 Ko, sans assistant d'installation ni fenêtre de réglages. Toujours au premier plan, mais jamais dans la barre des tâches ni dans la liste Alt+Tab.
+- **Léger et simple** — Un exécutable d'environ 100 Ko, sans assistant d'installation ni fenêtre de réglages. Toujours au premier plan, mais jamais dans la barre des tâches ni dans la liste Alt+Tab.
 - **7 langues** — Coréen · anglais · japonais · chinois · russe · italien · français. Suit le format régional de Windows.
 
 ## Téléchargement / Installation
@@ -40,7 +40,7 @@ Les paramètres d'alimentation et de veille de Windows ne sont jamais modifiés.
 | Installateur | [Télécharger](https://down.kilho.net/stayon?lang=fr) |
 | Portable (ZIP) | [Télécharger](https://down.kilho.net/stayon?lang=fr&nosetup) |
 
-Avec l'installateur, le chat apparaît dès la fin de l'installation. Pour la version portable, décompressez le ZIP et lancez `StayOn.exe`.
+Avec l'installateur, le chat apparaît dès la fin de l'installation. Pour la version portable, décompressez le ZIP et lancez `StayOn.exe`. L'écran d'installation permet de choisir de créer ou non un raccourci sur le bureau.
 
 Différence entre les deux : **Lancer au démarrage** ne peut être activé que dans la version avec installateur (dans la version portable, l'élément de menu est grisé).
 
@@ -80,7 +80,7 @@ Cliquez une fois sur le chat pour le réveiller avant d'ouvrir vos diapositives.
 **Laisser un long téléchargement ou une tâche tourner en votre absence**
 Réveillez le chat : le PC ne se mettra pas en veille pendant votre absence et la tâche continuera. Rendormez le chat à votre retour. Cela n'a rien à voir avec l'arrêt du PC : éteignez‑le vous‑même une fois la tâche terminée.
 
-**Teams · Slack me passe sans cesse en « Absent »**
+**Ma messagerie me passe sans cesse en « Absent »**
 Si vous ne faites que lire ou écouter une réunion sans bouger la souris, les messageries vous marquent absent. Avec le chat éveillé, cela n'arrive pas.
 
 **Je ne peux pas modifier les paramètres d'alimentation sur mon PC de bureau**
@@ -133,7 +133,7 @@ La langue de l'interface suit le format régional de Windows (coréen · anglais
 
 - Windows 10 ou Windows 11 (32 et 64 bits)
 - Aucun droit d'administrateur ni runtime supplémentaire requis.
-- La connexion Internet ne sert qu'à vérifier les nouvelles versions. Fonctionne hors ligne.
+- Fonctionne sans connexion Internet.
 
 ## Mises à jour
 

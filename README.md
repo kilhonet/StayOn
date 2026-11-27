@@ -24,13 +24,13 @@ Windows power and sleep settings are never touched. It only has an effect while 
 
 - **One click** — Click the cat to turn sleep prevention on or off. The right‑click menu and the notification area icon work too.
 - **Notification area icon** — In color while sleep prevention is on, gray while it is off. Left‑click turns it on or off; right‑click opens the same menu as the cat.
-- **Prevents screen‑off, sleep and lock** — The screen saver, screen timeout, sleep mode and auto‑lock don't kick in. It also keeps messengers such as Teams from showing you as "Away".
+- **Prevents screen‑off, sleep and lock** — The screen saver, screen timeout, sleep mode and auto‑lock don't kick in. It also keeps messengers from showing you as "Away".
 - **No Windows settings changed** — Power options and group policies are left alone. No administrator rights needed.
 - **A cat you can put anywhere** — Drag it where you like; the position is remembered. It can't leave the screen.
 - **Cat size 100 % · 200 % · 400 %** — Pick a cat size to suit your monitor. Crisp on high‑resolution (HiDPI) displays too. You can also hide the cat and use only the notification area icon.
 - **Uptime** — Shows the time since boot on the taskbar like an LED clock, in one of 8 colors.
 - **Run at boot** — The cat appears 3 minutes after you log on (installer version).
-- **Light and simple** — Rewritten in C: an executable of about 100 KB, no setup or settings window. Always on top, yet never in the taskbar or the Alt+Tab list.
+- **Light and simple** — An executable of about 100 KB, no setup or settings window. Always on top, yet never in the taskbar or the Alt+Tab list.
 - **7 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French, following the Windows regional format.
 
 ## Download / Installation
@@ -40,7 +40,7 @@ Windows power and sleep settings are never touched. It only has an effect while 
 | Installer | [Download](https://down.kilho.net/stayon?lang=en) |
 | Portable (ZIP) | [Download](https://down.kilho.net/stayon?lang=en&nosetup) |
 
-With the installer, the cat appears as soon as installation finishes. For the portable version, unzip and run `StayOn.exe`.
+With the installer, the cat appears as soon as installation finishes. For the portable version, unzip and run `StayOn.exe`. The setup screen lets you choose whether to create a desktop shortcut.
 
 Difference between the two: **Run at boot** can be turned on only in the installer version (in the portable version the menu item is grayed out).
 
@@ -80,7 +80,7 @@ Click the cat once to wake it before you open your slides. Click again when you'
 **Leave a long download or job running while away**
 Wake the cat and the PC won't sleep while you're gone, so the job keeps going. Put the cat back to sleep when you return. This has nothing to do with shutting the PC down — shut it down yourself once the job is finished.
 
-**Teams · Slack keeps switching me to "Away"**
+**My messenger keeps switching me to "Away"**
 If you only read or listen in a meeting without moving the mouse, messengers mark you as away. With the cat awake, that doesn't happen.
 
 **I can't change the power settings on my work PC**
@@ -133,7 +133,7 @@ The display language follows the Windows regional format (Korean · English · J
 
 - Windows 10 or Windows 11 (32‑bit and 64‑bit)
 - No administrator rights and no additional runtime required.
-- An internet connection is used only to check for new‑version notices. It works offline.
+- Works without an internet connection.
 
 ## Updates
 

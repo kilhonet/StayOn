@@ -26,13 +26,13 @@ As configurações de energia e suspensão do Windows não são tocadas. O efeit
 
 - **Um clique** — Clique no gato para ligar ou desligar a prevenção de suspensão. O menu do botão direito e o ícone da área de notificação também funcionam.
 - **Ícone da área de notificação** — Colorido quando a prevenção de suspensão está ligada, cinza quando está desligada. Clique esquerdo liga ou desliga; clique direito abre o mesmo menu do gato.
-- **Impede o apagamento da tela, a suspensão e o bloqueio** — Protetor de tela, desligamento da tela, modo de suspensão e bloqueio automático não são acionados. Também impede que mensageiros como o Teams mostrem você como "Ausente".
+- **Impede o apagamento da tela, a suspensão e o bloqueio** — Protetor de tela, desligamento da tela, modo de suspensão e bloqueio automático não são acionados. Também impede que os mensageiros mostrem você como "Ausente".
 - **Sem alterar as configurações do Windows** — Opções de energia e políticas de grupo ficam intactas. Não precisa de permissão de administrador.
 - **Um gato para colocar onde quiser** — Arraste-o para onde preferir; a posição é lembrada. Ele não sai da tela.
 - **Tamanho 100 % · 200 % · 400 %** — Escolha o tamanho do gato conforme o monitor. Nítido até em telas de alta resolução (HiDPI). Também dá para esconder o gato e usar só o ícone da área de notificação.
 - **Tempo desde a inicialização** — Mostra na barra de tarefas o tempo decorrido desde que o PC foi ligado, como um relógio de LED. 8 cores à escolha.
 - **Executar ao iniciar** — O gato aparece 3 minutos após o logon (versão com instalador).
-- **Leve e simples** — Reescrito em C: executável de cerca de 100 KB, sem assistente de instalação nem janela de configurações. Sempre no topo, mas nunca na barra de tarefas ou na lista Alt+Tab.
+- **Leve e simples** — Executável de cerca de 100 KB, sem assistente de instalação nem janela de configurações. Sempre no topo, mas nunca na barra de tarefas ou na lista Alt+Tab.
 - **7 idiomas** — Coreano · inglês · japonês · chinês · russo · italiano · francês. Segue o formato regional do Windows.
 
 ## Download / Instalação
@@ -42,7 +42,7 @@ As configurações de energia e suspensão do Windows não são tocadas. O efeit
 | Instalador | [Download](https://down.kilho.net/stayon?lang=pt) |
 | Portátil (ZIP) | [Download](https://down.kilho.net/stayon?lang=pt&nosetup) |
 
-Com o instalador, o gato aparece assim que a instalação termina. Na versão portátil, descompacte o ZIP e execute `StayOn.exe`.
+Com o instalador, o gato aparece assim que a instalação termina. Na versão portátil, descompacte o ZIP e execute `StayOn.exe`. Na tela de instalação, você pode escolher se quer criar um atalho na área de trabalho.
 
 Diferença entre as versões: **Run at boot** só pode ser ativado na versão com instalador (na portátil, o item de menu fica acinzentado).
 
@@ -82,7 +82,7 @@ Clique uma vez no gato para acordá-lo antes de abrir os slides. Ao terminar, cl
 **Deixar um download ou tarefa longa rodando enquanto se ausenta**
 Acorde o gato e o PC não dorme na sua ausência, então a tarefa continua. Ao voltar, é só fazer o gato dormir. Isso não tem relação com desligar o PC — desligue você mesmo quando a tarefa acabar.
 
-**Teams · Slack fica me colocando como "Ausente"**
+**Meu mensageiro fica me colocando como "Ausente"**
 Se você só lê ou ouve uma reunião sem mexer o mouse, os mensageiros marcam você como ausente. Com o gato acordado, isso não acontece.
 
 **Não consigo mudar as configurações de energia no PC da empresa**
@@ -135,7 +135,7 @@ O idioma da interface segue o formato regional do Windows (coreano · inglês ·
 
 - Windows 10 ou Windows 11 (32 e 64 bits)
 - Não requer permissão de administrador nem runtime adicional.
-- A conexão com a Internet é usada apenas para verificar avisos de nova versão. Funciona offline.
+- Funciona sem conexão com a Internet.
 
 ## Atualizações
 
